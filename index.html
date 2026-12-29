@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title>Scyphiest</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+
+    <body>
+
+        <script src="main.js"></script>
+
+        <header>
+            <h1>Scyphiest V2.2</h1>
+            <button onclick="toggleTheme()">/</button>
+        </header>
+
+        <div class="main">
+            <textarea id="crypt"></textarea>
+            <div class="main-buttons">
+                <button onclick="handleEncryptS()">ЗАШИФРОВАТЬ</button>
+                <button onclick="handleDecryptS()">РАСШИФРОВАТЬ</button>
+                <button onclick="copyToBuffer()">COPY</button>
+                <button onclick="clearTextArea()">CLEAR</button>
+            </div>
+        </div>
+
+    </body>
+</html>
